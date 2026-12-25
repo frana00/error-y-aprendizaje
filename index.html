@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="es-CL">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>¿Aprendemos más cuando nos equivocamos? | Error y aprendizaje</title>
+<meta name="description" content="Qué pasa después de un error, en 2,69 millones de respuestas de un juego de entrenamiento cognitivo.">
+<link rel="stylesheet" href="estilo.css">
+<main>
+<header><strong><i></i> CIENCIA COGNITIVA &nbsp; / &nbsp; APRENDIZAJE</strong><a href="#metodo">Fuentes y método ↓</a></header>
+<h1>¿Aprendemos más cuando nos equivocamos?</h1>
+<p class="bajada">1.000 personas jugaron a cambiar de regla con rapidez. Tras cada error frenaron, pero fallar más al principio no las llevó más lejos.</p>
+<div class="filtro" role="group" aria-label="Filtrar por edad"><span>Edad</span><div id="edades"></div></div>
+<div id="kpis" aria-live="polite"></div>
+<section class="dos">
+<div class="caja"><h2>La práctica funciona</h2><p class="sub">Aciertos por minuto en cada partida</p><div class="leyenda" data-leyenda></div><div class="grafico" id="g-ritmo"></div></div>
+<div class="caja"><h2>Los errores caen pronto y luego se estancan</h2><p class="sub">Porcentaje de respuestas incorrectas en cada partida</p><div class="leyenda" data-leyenda></div><div class="grafico" id="g-error"></div></div>
+</section>
+<section class="dos">
+<div class="caja"><h2>Después de un error, frenamos</h2><p class="sub">Milisegundos extra en las respuestas correctas siguientes, frente a no haber fallado</p><div class="grafico" id="g-pausa"></div><p class="lectura" id="t-pausa"></p></div>
+<div class="caja"><h2>La mayoría de los fallos viene del conflicto</h2><p class="sub">Porcentaje de error según si la hoja apunta y se mueve en la misma dirección</p><div class="grafico" id="g-situacion"></div><p class="lectura" id="t-situacion"></p></div>
+</section>
+<section class="caja">
+<h2>La trampa: ¿mejora más quien más falla?</h2><p class="sub" id="s-grupos"></p>
+<div class="filtro" role="group" aria-label="Forma de comparar" id="modos"></div>
+<div class="grafico" id="g-grupos" style="margin-top:16px"></div><p class="lectura" id="t-grupos"></p>
+</section>
+<details class="caja"><summary>Ver los datos en tablas</summary><div id="tablas"></div></details>
+<footer id="metodo"><h2>Cómo leer los datos</h2>
+<p>Son asociaciones, no pruebas de causa. Los datos miden aprendizaje en un juego, no cambios en el cerebro. Parte de la pausa puede deberse a cómo el juego avisa del error. Las líneas finas de las barras son intervalos de confianza del 95 %.</p>
+<p>La muestra solo incluye a personas que siguieron jugando. Cada una conserva unas 46 de sus primeras 60 partidas de <i>Ebb and Flow</i>, un juego de Lumosity.</p>
+<p>Fuente · Steyvers, Hawkins, Karayanidis y Brown (2019), <a href="https://doi.org/10.1073/pnas.1906788116">PNAS ↗</a>. Los datos originales están en <a href="https://osf.io/sxr5f/">OSF ↗</a> y no indican una licencia, por lo que aquí solo hay resultados agregados. Análisis independiente, sin relación con los autores ni con Lumosity.</p>
+<p><a href="https://github.com/frana00/error-y-aprendizaje">Ver análisis en Python y SQL ↗</a></p></footer>
+</main>
+<div id="tip" role="status"></div>
+<script src="datos.js"></script><script src="panel.js"></script>
+</html>
